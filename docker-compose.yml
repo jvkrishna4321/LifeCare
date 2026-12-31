@@ -1,0 +1,14 @@
+services:
+  lifecare:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      SUPABASE_URL: ${SUPABASE_DOCKER_URL:-http://host.docker.internal:54321}
+      SUPABASE_ANON_KEY: ${SUPABASE_ANON_KEY:?Set SUPABASE_ANON_KEY}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    restart: unless-stopped

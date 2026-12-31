@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+.streamlit/secrets.toml
+supabase/
+scripts/
+tests/
+__pycache__/
+.pytest_cache/
+*.pyc

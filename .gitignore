@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+supabase/.temp/
+*.pyc
+
+.vercel/
+.env.*
+!.env.example
+supabase/.branches/
+.DS_Store
